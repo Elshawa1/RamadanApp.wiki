@@ -2,7 +2,7 @@ Ramadan app is a custom Teams app that will be as social channel for corporate t
 
 The app provides an easy interface for corporate users to collaborate with 4 tabs; General , Donate , Ramadan Riddles and Feed.
 
-
+![Ramadan App](https://github.com/Elshawa1/RamadanApp/blob/main/RamadanApp.png)
 
 Deploying the app
 * [Deployment Guide](https://github.com/Elshawa1/RamadanApp/blob/main/Deployment%20Guide%20V1.2.pdf)
