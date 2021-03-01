@@ -5,4 +5,4 @@ The app provides an easy interface for corporate users to collaborate with 4 tab
 
 
 Deploying the app
-* [Deployment Guide](https://github.com/Elshawa1/RamadanApp/wiki/Deployment-Guide)
+* [Deployment Guide](https://github.com/Elshawa1/RamadanApp/blob/main/Deployment%20Guide%20V1.2.pdf)
